@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<meta name="google-site-verification" content="79fO4nIbDNa6Uu8aK1g5fiXKEdGfvHjofXswxJAZSr4">
+<script src="https://www.w3counter.com/tracker.js?id=139888"></script>
+<title>Bitcoin Doubler – Double Your BTC in 5 Minutes | Min 0.0008 BTC</title>
+<meta name="title"        content="Bitcoin Doubler – Double Your BTC in 5 Minutes | Min 0.0008 BTC">
+<meta name="description"  content="Trusted automated Bitcoin doubler. Invest 0.0008–5 BTC and receive 2× back within 5 minutes. 28 000+ users, 100% uptime, instant payouts.">
+<meta name="keywords"     content="bitcoin doubler, double bitcoin, double btc in 5 minutes, bitcoin investment, btc doubler, bitcoin multiplier, double your bitcoin, instant bitcoin payout, 0.0008 btc minimum, crypto investment 2024">
+<meta name="robots"       content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="language"     content="English">
+<meta name="revisit-after" content="1 days">
+<meta name="author"       content="BitDouble">
+<link rel="canonical"     href="https://btc-doubler.netlify.app/">
+<meta property="og:type"        content="website">
+<meta property="og:url"         content="hhttps://btc-doubler.netlify.app/">
+<meta property="og:title"       content="Bitcoin Doubler – Double Your BTC in 5 Minutes">
+<meta property="og:description" content="Invest 0.0008–5 BTC and receive 2× back within 5 minutes.">
+<meta property="og:image"       content="https://i.imgur.com/6SMCfi2.png">
+<meta name="twitter:card"        content="summary_large_image">
+<meta name="twitter:url"         content="https://btc-doubler.netlify.app/">
+<meta name="twitter:title"       content="Bitcoin Doubler – Double Your BTC in 5 Minutes">
+<meta name="twitter:description" content="Invest 0.0008–5 BTC and receive 2× back within 5 minutes.">
+<meta name="twitter:image"       content="https://i.imgur.com/6SMCfi2.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FinancialService","name":"Bitcoin Doubler","description":"Automated Bitcoin doubling platform. Invest 0.0008–5 BTC, receive 2× within 5 minutes.","url":"https://bitcoin-doubler.netlify.app/","currenciesAccepted":"BTC","openingHours":"Mo-Su 00:00-24:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"2847"},"offers":{"@type":"Offer","priceCurrency":"BTC","price":"0.0008","description":"Minimum 0.0008 BTC – receive 2× within 5 minutes"}}</script>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitcoin Doubler – Double Your BTC in 5 Minutes | Min 0.0008 BTC</title>
+<link rel="shortcut icon" href="favicons/2292-favicons-.-7471-favicon.png" type="image/x-icon">
+<link rel="stylesheet" href="css/css-css-bootstrap.min.css">
+<link rel="stylesheet" href="css/css-css-fontawesome-all.min.css">
+<link rel="stylesheet" href="css/css-css-flaticon.css">
+<link rel="stylesheet" href="css/css-css-slicknav.min.css">
+<link rel="stylesheet" href="css/css-css-animate.css">
+<link rel="stylesheet" href="css/css-css-owl.carousel.min.css">
+<link rel="stylesheet" href="css/css-css-magnific-popup.css">
+<link rel="stylesheet" href="css/css-css-style.css">
+<link rel="stylesheet" href="css/css-css-responsive.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-139349644-1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','UA-139349644-1');</script>
+<style>
+#frmContact div{margin-bottom:15px}
+.demoInputBox{padding:10px;border:1px solid orange;border-radius:3px}
+.error{background:#FF6600;border:#AA4502 1px solid;padding:5px 10px;color:#fff;border-radius:4px}
+.success{background:#12CC1A;border:#0FA015 1px solid;padding:5px 10px;color:#fff;border-radius:4px}
+.info{font-size:.8em;color:#FF6600;letter-spacing:2px;padding-left:5px}
+</style>
+<script src="js/1290-js-jquery-2.1.1.min.js" type="text/javascript"></script>
+<script>
+function sendContact(){var valid=validateContact();if(valid){jQuery.ajax({url:"contact_mail.php",data:'userName='+$("#userName").val()+'&userEmail='+$("#userEmail").val()+'&subject='+$("#subject").val()+'&content='+$(content).val(),type:"POST",success:function(data){$("#mail-status").html(data);},error:function(){}});}}
+function validateContact(){var valid=true;$(".demoInputBox").css('background-color','');$(".info").html('');if(!$("#subject").val()){$("#subject-info").html("(required)");$("#subject").css('background-color','#FFFFDF');valid=false;}if(!$("#content").val()){$("#content-info").html("(required)");$("#content").css('background-color','#FFFFDF');valid=false;}return valid;}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+
+
+
+
+<!-- support bar -->
+<div class="support-bar">
+  <div class="container">
+    <div class="row justify-content-end">
+      <div class="col-lg-9 col-md-12 col-sm-12 support-bar-curve">
+        <div class="support-wrapper">
+          <div class="support-bar-left">
+            <span class="support-item"><i class="fab fa-bitcoin"></i> <span id="live_price">Loading…</span></span>
+          </div>
+          <div class="support-bar-right">
+            <span class="support-item"><i class="fas fa-clock"></i> <span id="live_clock">00:00:00</span></span>
+            <span class="support-item" id="today_date"><i class="fas fa-calendar-alt"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- navbar -->
+<nav class="navbar-area">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 col-xs-3">
+        <a href="index.html" class="logo">
+          <img src="images/images-img-logo.png" alt="Bitcoin Doubler">
+        </a>
+      </div>
+      <div class="col-lg-9 col-xs-9">
+        <div class="responsive-menu"></div>
+        <ul id="primary-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#get_started">How to</a></li>
+          <li><a href="#testimonial">Testimonial</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- hero -->
+<header class="header-area header-bg" id="home">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-7 col-md-12 col-sm-12">
+        <div class="left-content">
+          <h1 class="wow slideInDown">Double Your Bitcoin In Just 5 Minutes</h1>
+          <p class="wow slideInUp">This is a trusted Bitcoin investment platform on which you can safely invest and get <strong style="color:#fff">double your investment within 5 minutes</strong>. Our automated system gathers data from blockchain transfers and crypto exchanges to predict Bitcoin price movements.</p>
+        </div>
+      </div>
+      <div class="col-lg-5 col-md-12 col-sm-12">
+        <div class="right-content wow slideInLeft">
+          <div class="invest-box-wrapper">
+            <h3>Invest Now</h3>
+            <h6>Minimum Investment</h6>
+            <h6>Maximum Investment</h6>
+            <!-- Min / Return / Max row -->
+            <div class="invest-range-row">
+              <div class="invest-range-badge">
+                <span class="irb-label">Min</span>
+                <span class="irb-value">0.0008 BTC</span>
+              </div>
+              <div class="invest-range-badge green">
+                <span class="irb-label">Return</span>
+                <span class="irb-value">2× BTC</span>
+              </div>
+              <div class="invest-range-badge">
+                <span class="irb-label">Max</span>
+                <span class="irb-value">5.0000 BTC</span>
+              </div>
+            </div>
+            <div class="invest-form-wrapper">
+              <form id="invest-form" action="indexpay.html" novalidate>
+                <input type="text" name="subject" id="subject" autocomplete="off" placeholder="Enter your Bitcoin receiving address…">
+                <input type="text" name="content" id="content" autocomplete="off" placeholder="Amount to invest (0.0008 – 5 BTC)">
+                <input type="submit" name="submit" id="invest-btn" value="Invest Now →">
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- how it works -->
+<section class="double-your-coin-area" id="get_started">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center">
+        <div class="section-title">
+          <h2>How to double <span class="colored-text">your coin?</span></h2>
+          <p>BitDouble is a fully automated Bitcoin doubler platform operating with no human intervention. Our automated system gathers information from the blockchain transfers and cryptocurrency exchanges to study and predict the Bitcoin price. Our servers open and close thousands of transactions per minute to double your Bitcoins. 100% uptime guaranteed.</p>
+        </div>
+      </div>
+    </div>
+    <div class="row justify-content-between">
+      <div class="col-lg-6">
+        <div class="single-coin-box yellow wow slideInLeft">
+          <div class="icon"><i class="flaticon-notebook"></i></div>
+          <div class="content">
+            <h4>Add Bitcoin Address</h4>
+            <p>Enter your receiving Bitcoin wallet address where you want your doubled BTC sent.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="single-coin-box blue wow slideInDown">
+          <div class="icon"><i class="flaticon-wallet"></i></div>
+          <div class="content">
+            <h4>Open Deposit</h4>
+            <p>Deposit BTC (min <strong style="color:#fff">0.0008 BTC</strong> – max <strong style="color:#fff">5 BTC</strong>) to the address shown on the payment page.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="single-coin-box green wow slideInUp">
+          <div class="icon"><i class="flaticon-withdrawing-money-from-atm"></i></div>
+          <div class="content">
+            <h4>Automatic Withdrawal</h4>
+            <p>Our system automatically sends 2× your deposit back to your wallet within 5 minutes.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="single-coin-box red wow slideInRight">
+          <div class="icon"><i class="flaticon-bars"></i></div>
+          <div class="content">
+            <h4>Start Earning Profit</h4>
+            <p>Receive your doubled BTC within 5 minutes and reinvest anytime you like.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- deposit area (kept as original) -->
+<section class="deposit-area" id="payout">
+  <div class="container-fluid"><div class="row"></div></div>
+</section>
+
+<!-- why choose us -->
+<section class="why-us-area" id="affilate">
+  <div class="container">
+    <section class="why-us-area" id="#">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <div class="section-title">
+              <h2>Why <span class="colored-text">Choose Us?</span></h2>
+              <p>We place a very high value on transparency. At BitDouble you can monitor and follow all deposits and payouts of any user in real-time at any time.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-12">
+            <div class="left-content">
+              <div class="thumb"><img src="images/images-img-why-us-left.jpg" alt="Bitcoin Investment"></div>
+              <div class="content">
+                <h4>Bitcoin Investment</h4>
+                <p>BitDouble INC is a fully certified and licensed company under the name Bitcoin Explore Limited with Company number 11778392.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-8 col-md-12 col-xs-12">
+            <div class="right-content">
+              <div class="row">
+                <div class="col-lg-6 col-md-6">
+                  <div class="singl-why-us-box yellow">
+                    <div class="icon"><i class="flaticon-team"></i></div>
+                    <div class="content">
+                      <div class="header"><h4>24/7 Support</h4></div>
+                      <p>Our support team is always online 24/7 to give you instant responses to all your questions.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                  <div class="singl-why-us-box blue">
+                    <div class="icon"><i class="flaticon-help"></i></div>
+                    <div class="content">
+                      <div class="header"><h4>Profitable</h4></div>
+                      <p>Investing your Bitcoins on BitDouble is always a win-win — return on investment is guaranteed and profitable.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                  <div class="singl-why-us-box green">
+                    <div class="icon"><i class="flaticon-rocket-ship"></i></div>
+                    <div class="content">
+                      <div class="header"><h4>Instant Payments</h4></div>
+                      <p>Everything is automated on fast VPS Cloud Hosting — no delays in our system, payouts within 5 minutes.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                  <div class="singl-why-us-box red">
+                    <div class="icon"><i class="flaticon-cogwheel-outline"></i></div>
+                    <div class="content">
+                      <div class="header"><h4>Certified &amp; Safe</h4></div>
+                      <p>Unlike others, BitDouble provides 100% user protection and full data retention.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- transactions -->
+    <div class="all-transation-area" id="testimonial">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="tab-navbar-area">
+              <ul class="nav nav-tabs" role="tablist">
+                <li class="nav-item">
+                  <a class="nav-link active" data-toggle="tab" href="#transaction">
+                    <h4>Live Transactions <span class="number"></span></h4>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="tab-content-area">
+              <div class="tab-content">
+                <div id="transaction" class="tab-pane active transaction table-responsive">
+                  <table class="table">
+                    <thead>
+                      <tr>
+                        <th>Date</th>
+                        <th>Currency</th>
+                        <th>Address</th>
+                        <th>Deposit Amount</th>
+                        <th>Payment (2×)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">1M5HhMqqjY8aMGvtd8FhDSLNnLv2fazjHT</td><td data-label="amount">4.0330 <strong class="colored-text">BTC</strong></td><td data-label="payment">8.0660 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">1JL31tjaD3tqsHk2UgdqSpZYxSDkrqXCY9</td><td data-label="amount">1.5000 <strong class="colored-text">BTC</strong></td><td data-label="payment">3.0000 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">1C7fp6g9UzVodY95byRQVcU8c79bGHdHiW</td><td data-label="amount">0.0008 <strong class="colored-text">BTC</strong></td><td data-label="payment">0.0016 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">17UDCbomKCkUvaR7y5zUBbgnccRrBUED33</td><td data-label="amount">0.3320 <strong class="colored-text">BTC</strong></td><td data-label="payment">0.6640 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">36sqQ67JnohzBx4yr167YNvUAWztCQsDJU</td><td data-label="amount">0.8880 <strong class="colored-text">BTC</strong></td><td data-label="payment">1.7760 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">3Fs3r16S98ycutytWWE9b9bi4rgYb1He3t</td><td data-label="amount">0.3510 <strong class="colored-text">BTC</strong></td><td data-label="payment">0.7020 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">17euZrYwtnWtLtNs4MA4sejK7yUHGGXLFi</td><td data-label="amount">0.4330 <strong class="colored-text">BTC</strong></td><td data-label="payment">0.8660 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">13eFQ9Wp6MuX6FrzQURUufmBzy8EiAx6NJ</td><td data-label="amount">0.0710 <strong class="colored-text">BTC</strong></td><td data-label="payment">0.1420 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">12WNs4BVtN3B3M2VzVbvWgBLG5CrSZ14kK</td><td data-label="amount">0.0047 <strong class="colored-text">BTC</strong></td><td data-label="payment">0.0094 <strong class="colored-text">BTC</strong></td></tr>
+                      <tr><td data-label="date"><i class="fas fa-calendar-alt"></i> <script>document.write(new Date().toLocaleDateString());</script></td><td data-label="currency"><i class="fab fa-bitcoin"></i> Bitcoin</td><td data-label="address">1EidyW7a1VgHBmtnEENevLJDLL8DDsSQqk</td><td data-label="amount">0.2090 <strong class="colored-text">BTC</strong></td><td data-label="payment">0.4180 <strong class="colored-text">BTC</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- faq -->
+    <section class="faq-area" id="faq">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <div class="section-title">
+              <h2>Frequently Asked <span class="colored-text">Questions</span></h2>
+              <p>Investors need to be sure of certain things before proceeding with investment. We are always available to respond.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-6">
+            <div id="accordion" class="accordion-wrapper">
+              <div class="card"><div class="card-header" id="headingOne"><h5 class="mb-0"><button class="btn btn-link" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false">Minimum and maximum deposit</button></h5></div><div id="collapseOne" class="collapse" data-parent="#accordion"><div class="card-body">The minimum deposit is <strong>0.0008 BTC</strong> and the maximum is <strong>5.0000 BTC</strong>. All amounts outside this range will not be processed.</div></div></div>
+              <div class="card"><div class="card-header" id="headingTwo"><h5 class="mb-0"><button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseTwo">Does it ever take longer than 5 minutes?</button></h5></div><div id="collapseTwo" class="collapse" data-parent="#accordion"><div class="card-body">No. We have an emergency savings wallet that ensures all doubles are paid on time, even during high-traffic periods.</div></div></div>
+              <div class="card"><div class="card-header" id="headingThree"><h5 class="mb-0"><button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseThree">What payment methods do you accept?</button></h5></div><div id="collapseThree" class="collapse" data-parent="#accordion"><div class="card-body">We accept only Bitcoin (BTC). All wallet types including exchange wallets are supported.</div></div></div>
+              <div class="card"><div class="card-header" id="headingFour"><h5 class="mb-0"><button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseFour">Why is your service trusted?</button></h5></div><div id="collapseFour" class="collapse" data-parent="#accordion"><div class="card-body">Our algorithm is completely transparent — all transactions show in real time on the blockchain. Registered as Bitcoin Explore Limited, Company #11778392.</div></div></div>
+              <div class="card"><div class="card-header" id="headingFive"><h5 class="mb-0"><button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseFive">Bitcoin Doubler Services Explained</button></h5></div><div id="collapseFive" class="collapse" data-parent="#accordion"><div class="card-body">Deposit minimum <strong>0.0008 BTC</strong>. Our algorithm doubles it and sends it back within 5 minutes. Guaranteed payment, no risk.</div></div></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div id="accordion_2" class="accordion-wrapper">
+              <div class="card"><div class="card-header" id="headingOne_2"><h5 class="mb-0"><button class="btn btn-link" data-toggle="collapse" data-target="#collapseOne_2">Why choose us?</button></h5></div><div id="collapseOne_2" class="collapse" data-parent="#accordion_2"><div class="card-body">Full blockchain transparency — every transaction is verifiable. Over 28,000 satisfied users. No other platform matches our combination of speed, security, and guaranteed returns.</div></div></div>
+              <div class="card"><div class="card-header" id="headingTwo_2"><h5 class="mb-0"><button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseTwo_2">Revolution of Bitcoin Services</button></h5></div><div id="collapseTwo_2" class="collapse" data-parent="#accordion_2"><div class="card-body">Cryptocurrency has revolutionized global investment. Bitcoin doubler services have emerged as one of the fastest-growing segments — with BitDouble leading in speed and reliability.</div></div></div>
+              <div class="card"><div class="card-header" id="headingThree_2"><h5 class="mb-0"><button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseThree_2">Use Our System to Earn 2× Your Coins!</button></h5></div><div id="collapseThree_2" class="collapse" data-parent="#accordion_2"><div class="card-body">Deposit BTC → our algorithm processes it → you receive 2× back within 5 minutes. Investments range from <strong>0.0008 BTC</strong> to <strong>5 BTC</strong>.</div></div></div>
+              <div class="card"><div class="card-header" id="headingFour_2"><h5 class="mb-0"><button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseFour_2">How does the Bitcoin doubler work?</button></h5></div><div id="collapseFour_2" class="collapse" data-parent="#accordion_2"><div class="card-body">Fully automated — no human intervention. Our servers open and close thousands of transactions per minute, analyzing price differences and fees to generate your 2× return. 100% uptime guaranteed.</div></div></div>
+              <div class="card"><div class="card-header" id="headingFive_2"><h5 class="mb-0"><button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapseFive_2">Can I withdraw BTC from exchanges?</button></h5></div><div id="collapseFive_2" class="collapse" data-parent="#accordion_2"><div class="card-body">Yes! Our Bitcoin Doubler accepts investments from all types of Bitcoin wallets, including exchange wallets (Binance, Coinbase, Kraken, etc.).</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact-area" id="contact">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <div class="section-title">
+              <h2>Contact <span class="colored-text">Us</span></h2>
+              <p>Have questions? Our 24/7 support team is ready to help. Open a ticket below.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="contact-from-wrapper" id="contact-form-wrapper">
+              <form action="index.html" id="contact_form">
+                <div class="row">
+                  <div class="col-lg-6 col-md-12">
+                    <div class="form-element"><div class="has-icon"><input type="text" id="username" placeholder="Enter your name…"><div class="the-icon"><i class="fas fa-user"></i></div></div></div>
+                    <div class="form-element"><div class="has-icon"><input type="tel" id="phone_number" placeholder="Enter your phone…"><div class="the-icon"><i class="fas fa-phone"></i></div></div></div>
+                  </div>
+                  <div class="col-lg-6 col-md-12">
+                    <div class="form-element"><div class="has-icon"><input type="email" id="user_email" placeholder="Enter your email…"><div class="the-icon"><i class="fas fa-envelope"></i></div></div></div>
+                    <div class="form-element"><div class="has-icon"><input type="text" id="msg_subject" placeholder="Enter your subject…"><div class="the-icon"><i class="fas fa-angle-down"></i></div></div></div>
+                  </div>
+                  <div class="col-lg-12">
+                    <div class="form-element"><div class="has-icon textarea"><textarea rows="9" cols="30" id="message" placeholder="Enter your message…"></textarea><div class="the-icon"><i class="fas fa-pencil-alt"></i></div></div></div>
+                    <input type="submit" value="Submit Now">
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</section>
+
+<div class="back-to-top"><i class="fas fa-angle-up"></i></div>
+<div class="preloader" id="preloader"><div class="preloader-wrapper"><div class="preloader-img"><img src="images/images-img-preloader.png" alt=""></div></div></div>
+
+<script src="js/2513-js-js-jquery.js"></script>
+<script src="js/7600-js-js-popper.min.js"></script>
+<script src="js/2862-js-js-bootstrap.min.js"></script>
+<script src="js/632-js-js-jquery.slicknav.min.js"></script>
+<script src="js/7734-js-js-owl.carousel.min.js"></script>
+<script src="js/2794-js-js-jquery.magnific-popup.js"></script>
+<script src="js/2599-js-js-waypoints.min.js"></script>
+<script src="js/5429-js-js-wow.min.js"></script>
+<script src="js/4378-js-js-jquery.counterup.min.js"></script>
+<script src="js/477-js-js-contact.js"></script>
+<script src="js/3308-js-js-main.js"></script>
+<script src="js/enhance.js"></script>
+</body>
+</html>
